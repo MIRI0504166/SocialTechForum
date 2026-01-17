@@ -12,7 +12,7 @@ namespace Mock
     {
             public static async Task SeedAsync(Database db)
             {
-                if (await db.Users.AnyAsync()) return; // אם כבר קיים – לא מריץ שוב
+                if (await db.Users.AnyAsync()) return; // if exist - it's not run
 
                 var rnd = new Random();
 
